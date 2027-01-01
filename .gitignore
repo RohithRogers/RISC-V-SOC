@@ -1,0 +1,20 @@
+# RARS tool and bundled files
+tools/rars/
+
+# Simulation and build outputs
+*.vcd
+*.vvp
+single_cycle/build/
+build/
+pipelined/rtl/M_ext/sim
+
+# Temporary / scratch files
+_check_*.sv
+*.log
+*.tmp
+
+# Tooling / IDE / OS
+.github/modernize/
+.vscode/
+.DS_Store
+Thumbs.db
